@@ -1,0 +1,74 @@
+.flight{
+    height: 100px;
+    width: 100px;
+    background-image: url(flight.avif);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.train{
+    height: 100px;
+    width: 100px;
+    background-image: url(train.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.car{
+    height: 100px;
+    width: 100px;
+    background-image: url(car.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.bus{
+    height: 100px;
+    width: 100px;
+    background-image: url(bus.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 3.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.bike{
+    height: 100px;
+    width: 100px;
+    background-image: url(bike.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.cycle{
+    height: 100px;
+    width: 100px;
+    background-image: url(cycle.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes movebox{
+    from{
+        margin-left: 0px;
+    }
+    to{
+        margin-left: 500px;
+    }
+}
